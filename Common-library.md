@@ -3,6 +3,7 @@ These methods are used repeatedly in the code samples provided. In order for it 
 
 `
 import Common
+
 from Common import *
 `
 
@@ -10,8 +11,11 @@ or if located elsewhere referenced as follows:
 
 `
 import sys
+
 sys.path.append(commonlibraryDebugLocation)
+
 import Common
+
 from Common import *
 `
 
