@@ -16,7 +16,7 @@ or if located elsewhere referenced as follows:
 `from Common import *`
 
 ## Output
-Writes data either to the console or the Revit Batchprocessor Log.
+Writes data to either the console or the Revit Batchprocessor Log window.
 
 ## InTransaction
 Wraps a passed in action into a Revit transaction.
