@@ -2,13 +2,12 @@
 
 Code sample provided in this repository fall into one of two categories:
 
-- Reading and exporting model data without affecting the actual Revit model
-- Modifying the Revit model
+- Reading and exporting model data without affecting the actual Revit model (script file name starts with: 'Report')
+- Modifying the Revit model (script file name starts with 'Modify')
 
 ## Structure
 
-Python files ending on:
+Python files starting with:
 
-- *_executeThis* are scripts executed on the Revit document.
-- *_PreProceesor* are scripts executed as the pre processing step
-- *_PostProceesor* are scripts executed as the post processing step
+- Pre_ are scripts executed as the pre processing step
+- Post_ are scripts executed as the post processing step
