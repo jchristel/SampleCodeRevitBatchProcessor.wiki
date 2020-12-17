@@ -20,13 +20,13 @@ Pre and Post processing are available in the User Interface once *Show Advanced 
 
 Batch scripts located in the /BAT directory assume that the command line version of the batch processor is used. These scripts demonstrate how to:
 
-Run multiple sessions of the batch processor in parallel running the same task script on a number of files: [modify parallel simple](https://github.com/jchristel/SampleCodeRevitBatchProcessor/tree/Revit-2019/BAT)
+- Run multiple sessions of the batch processor in parallel running the same task script on a number of files: [modify parallel simple](https://github.com/jchristel/SampleCodeRevitBatchProcessor/tree/Revit-2019/BAT)
 
 Useful when a simple task, which does not require any post processing, applied to a bigger number of files needs to be sped up. The sample shows how to start 2 processes but it could be any number of sessions your hardware (RAM) supports. 
 Note the few second wait in between batch processor instances being started: this allows for separate log files per instance.
 
 
-- run multiple chained sessions of the batch processor in parallel with a post process executed outside the batch processor environment [modify parallel in sequence with post process](https://github.com/jchristel/SampleCodeRevitBatchProcessor/blob/Revit-2019/BAT/MofifyChainedParallelWithPostProcess.bat) 
+- Run multiple chained sessions of the batch processor in parallel with a post process executed outside the batch processor environment [modify parallel in sequence with post process](https://github.com/jchristel/SampleCodeRevitBatchProcessor/blob/Revit-2019/BAT/MofifyChainedParallelWithPostProcess.bat) 
 
 Useful when multiple steps need to be applied to Revit files which cannot be done in one step. i.e. 
 Step 1) A revision is created and added to a splash screen (executed in parallel running sessions in batch processor to speed things up), followed by step 2, which only starts when step 1 for all parallel running instances of batch processor is completed. 
