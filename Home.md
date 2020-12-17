@@ -5,6 +5,8 @@ Code sample provided in this repository fall into one of two categories:
 - Reading and exporting model data without affecting the actual Revit model (script file name starts with: 'Report')
 - Modifying the Revit model (script file name starts with 'Modify')
 
+All python sample scripts can be used with either the GUI version of the batch processor (BatchRvtGUI.exe) or the command line (BatchRvt.exe) version.
+
 ## Structure
 
 Python files starting with:
@@ -13,3 +15,19 @@ Python files starting with:
 - Post_ are scripts executed as the post processing step
 
 Pre and Post processing are available in the User Interface once *Show Advanced Options* is checked.
+
+## Batch files
+
+Batch scripts located in the /BAT directory assume that the command line version of the batch processor is used. These scripts demonstrate how to:
+
+Run multiple sessions of the batch processor in parallel running the same task script on a number of files: [modify parallel simple](https://github.com/jchristel/SampleCodeRevitBatchProcessor/tree/Revit-2019/BAT)
+
+Useful when a simple task, which does not require any post processing, applied to a bigger number of files needs to be sped up. The sample shows how to start 2 processes but it could be any number of sessions your hardware (RAM) supports. 
+Note the few second wait in between batch processor instances being started: this allows for separate log files per instance.
+
+
+- run multiple chained sessions of the batch processor in parallel with a post process executed outside the batch processor environment [modify parallel in sequence with post process](https://github.com/jchristel/SampleCodeRevitBatchProcessor/blob/Revit-2019/BAT/MofifyChainedParallelWithPostProcess.bat) 
+
+Useful when multiple steps need to be applied to Revit files which cannot be done in one step. i.e. 
+Step 1) A revision is created and added to a splash screen (executed in parallel running sessions in batch processor to speed things up), followed by step 2, which only starts when step 1 for all parallel running instances of batch processor is completed. 
+Step 2 may for instance detach same models and prepare them for distribution. After all instances of the batch processor have completed step 2, a post process is started. This is done outside the batch processor interface since it can not be guaranteed which instance of the batch processor finishes last and is therefore the one which could be running the post process.
