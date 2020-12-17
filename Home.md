@@ -31,3 +31,35 @@ Note the few second wait in between batch processor instances being started: thi
 Useful when multiple steps need to be applied to Revit files which cannot be done in one step. i.e. 
 Step 1) A revision is created and added to a splash screen (executed in parallel running sessions in batch processor to speed things up), followed by step 2, which only starts when step 1 for all parallel running instances of batch processor is completed. 
 Step 2 may for instance detach same models and prepare them for distribution. After all instances of the batch processor have completed step 2, a post process is started. This is done outside the batch processor interface since it can not be guaranteed which instance of the batch processor finishes last and is therefore the one which could be running the post process.
+
+## Typical Task Script Structure
+
+Typically the sample scripts provided here follow this structure:
+
+- GPL  License block
+- Short description of what the script does
+- import statements block
+- debug flag: I use the Revit Python Shell to debug scripts. Since the modules associated with the batch processor are not available in my version of that environment I needed a way to disable import statements associated with the Revit batch processor.
+> `# flag whether this runs in debug or not`
+> `debug_ = False`
+
+- path and import of libraries these sample scripts rely on. In the moment I have multiple copies of these scripts and their libraries scattered around multiple project location. Not ideal, but it allows for customisation and tinkering without introducing breaking changes to all project versions.
+> `# set path to common library``
+> `import sys``
+> `sys.path.append(commonlibraryDebugLocation_)``
+> `# import common library``
+> `import Common as com``
+> `from Common import *``
+
+- Another import block (could probably be moved to the top one)
+- Output method (My Python knowledge is not that advanced and I struggled to move this code into a separate library without creating dependency problems)
+- My code section: contains utility methods specific to this task script.
+
+> `# -------------`
+> `# my code here:`
+> `# -------------`
+
+- Main section: Usually entry point or method of script.
+> `# -------------`
+> `# main:`
+> `# -------------`
