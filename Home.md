@@ -41,26 +41,47 @@ Typically the sample scripts provided here follow this structure:
 - import statements block
 - debug flag: I use the Revit Python Shell to debug scripts. Since the modules associated with the batch processor are not available in my version of that environment I needed a way to disable import statements associated with the Revit batch processor.
 
-> # flag whether this runs in debug or not
-> debug_ = False
+```python
+# flag whether this runs in debug or not
+debug_ = False
+```
 
-- path and import of libraries these sample scripts rely on. In the moment I have multiple copies of these scripts and their libraries scattered around multiple project location. Not ideal, but it allows for customisation and tinkering without introducing breaking changes to all project versions.
-> # set path to common library
-> import sys
-> sys.path.append(commonlibraryDebugLocation_)
-> # import common library
-> import Common as com
-> from Common import *
+- Path and import of libraries these sample scripts rely on. In the moment I have multiple copies of these scripts and their libraries scattered around multiple project location. Not ideal, but it allows for customisation and tinkering without introducing breaking changes to all project versions.
+
+```python
+# set path to common library
+import sys
+sys.path.append(commonlibraryDebugLocation_)
+# import common library
+import Common as com
+from Common import *
+```
 
 - Another import block (could probably be moved to the top one)
 - Output method (My Python knowledge is not that advanced and I struggled to move this code into a separate library without creating dependency problems)
 - My code section: contains utility methods specific to this task script.
 
-> # -------------
-> # my code here:
-> # -------------
+```python
+# -------------
+# my code here:
+# -------------
+```
 
 - Main section: Usually entry point or method of script.
-> # -------------
-> # main:
-> # -------------
+
+```python
+# -------------
+# main:
+# -------------
+```
+
+## Libraries
+
+* Common
+* CommonPost
+* RevitExport
+* RevitSharedParameterAdd
+* SolibriIFCOptimizer
+* RevitFamilyUtils
+* RevitFamilyLoadOption
+* Result
