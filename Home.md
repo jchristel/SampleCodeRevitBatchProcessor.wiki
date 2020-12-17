@@ -5,7 +5,7 @@ Code sample provided in this repository fall into one of two categories:
 - Reading and exporting model data without affecting the actual Revit model (script file name starts with: 'Report')
 - Modifying the Revit model (script file name starts with 'Modify')
 
-All python sample scripts can be used with either the GUI version of the batch processor (BatchRvtGUI.exe) or the command line (BatchRvt.exe) version.
+All python sample scripts can be used with either the GUI version of the batch processor ([BatchRvtGUI.exe](https://github.com/bvn-architecture/RevitBatchProcessor#revit-batch-processor-rbp)) or the command line ([BatchRvt.exe](https://github.com/bvn-architecture/RevitBatchProcessor#command-line-interface)) version.
 
 ## Repository Structure
 
@@ -22,19 +22,20 @@ Batch scripts located in the /BAT directory assume that the command line version
 
 - Run multiple sessions of the batch processor in parallel running the same task script on a number of files: [modify parallel simple](https://github.com/jchristel/SampleCodeRevitBatchProcessor/tree/Revit-2019/BAT)
 
-Useful when a simple task, which does not require any post processing, applied to a bigger number of files needs to be sped up. The sample shows how to start 2 processes but it could be any number of sessions your hardware (RAM) supports. 
+Used cases: Simple tasks, which do not require any post processing, applied to a bigger number of files needs to be sped up. The sample shows how to start 2 processes but it could be any number of sessions your hardware (RAM) supports. 
 Note the few second wait in between batch processor instances being started: this allows for separate log files per instance.
 
 
 - Run multiple chained sessions of the batch processor in parallel with a post process executed outside the batch processor environment [modify parallel in sequence with post process](https://github.com/jchristel/SampleCodeRevitBatchProcessor/blob/Revit-2019/BAT/MofifyChainedParallelWithPostProcess.bat) 
 
-Useful when multiple steps need to be applied to Revit files which cannot be done in one step. i.e. 
+Use cases: in scenarios where multiple steps need to be applied to Revit files which cannot be done in one step. i.e. 
 Step 1) A revision is created and added to a splash screen (executed in parallel running sessions in batch processor to speed things up), followed by step 2, which only starts when step 1 for all parallel running instances of batch processor is completed. 
 Step 2 may for instance detach same models and prepare them for distribution. After all instances of the batch processor have completed step 2, a post process is started. This is done outside the batch processor interface since it can not be guaranteed which instance of the batch processor finishes last and is therefore the one which could be running the post process.
 
 ## UI Samples
 
-These scripts show as a sample a task file selection user interface which currently needs to be run before the batch processor process.
+These scripts located in the /UI folder show, as a sample, a task file selection user interface which currently needs to be run before the batch processor process.
+
 Batch file sample to be provided soon. 
 
 ## Typical Task Script Structure
