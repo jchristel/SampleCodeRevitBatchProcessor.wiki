@@ -77,11 +77,15 @@ from Common import *
 
 ## Libraries
 
-* Common
-* CommonPost
-* RevitExport
-* RevitSharedParameterAdd
-* SolibriIFCOptimizer
-* RevitFamilyUtils
-* RevitFamilyLoadOption
-* Result
+The sample scripts provided make use of some utility libraries. A list of currently used libraries and their content is below:
+
+| Name | Content |
+|---|---|
+| Common | TBC |
+| CommonPost | TBC | 
+| RevitExport | TBC |
+| RevitSharedParameterAdd | TBC |
+| SolibriIFCOptimizer | TBC |
+| RevitFamilyUtils | TBC |
+| RevitFamilyLoadOption | TBC |
+| Result | TBC |
