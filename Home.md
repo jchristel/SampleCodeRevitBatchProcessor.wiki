@@ -32,6 +32,11 @@ Useful when multiple steps need to be applied to Revit files which cannot be don
 Step 1) A revision is created and added to a splash screen (executed in parallel running sessions in batch processor to speed things up), followed by step 2, which only starts when step 1 for all parallel running instances of batch processor is completed. 
 Step 2 may for instance detach same models and prepare them for distribution. After all instances of the batch processor have completed step 2, a post process is started. This is done outside the batch processor interface since it can not be guaranteed which instance of the batch processor finishes last and is therefore the one which could be running the post process.
 
+## UI Samples
+
+These scripts show as a sample a task file selection user interface which currently needs to be run before the batch processor process.
+Batch file sample to be provided soon. 
+
 ## Typical Task Script Structure
 
 Typically the sample scripts provided here follow this structure:
