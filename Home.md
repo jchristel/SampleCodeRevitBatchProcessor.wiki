@@ -39,7 +39,7 @@ Typically the sample scripts provided here follow this structure:
 - GPL  License block
 - Short description of what the script does
 - import statements block
-- debug flag: I use the Revit Python Shell to debug scripts. Since the modules associated with the batch processor are not available in my version of that environment I needed a way to disable import statements associated with the Revit batch processor.
+- debug flag: I use the [Revit Python Shell](https://github.com/architecture-building-systems/revitpythonshell) to debug scripts. Since the modules associated with the batch processor are not available in my version of that environment I needed a way to disable import statements associated with the Revit batch processor.
 
 ```python
 # flag whether this runs in debug or not
