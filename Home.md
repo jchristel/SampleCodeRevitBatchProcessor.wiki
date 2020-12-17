@@ -11,3 +11,5 @@ Python files starting with:
 
 - Pre_ are scripts executed as the pre processing step
 - Post_ are scripts executed as the post processing step
+
+Pre and Post processing are available in the User Interface once *Show Advanced Options* is checked.
