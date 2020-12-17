@@ -7,7 +7,7 @@ Code sample provided in this repository fall into one of two categories:
 
 All python sample scripts can be used with either the GUI version of the batch processor (BatchRvtGUI.exe) or the command line (BatchRvt.exe) version.
 
-## Structure
+## Repository Structure
 
 Python files starting with:
 
