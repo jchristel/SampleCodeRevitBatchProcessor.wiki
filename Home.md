@@ -32,11 +32,16 @@ Use cases: in scenarios where multiple steps need to be applied to Revit files w
 Step 1) A revision is created and added to a splash screen (executed in parallel running sessions in batch processor to speed things up), followed by step 2, which only starts when step 1 for all parallel running instances of batch processor is completed. 
 Step 2 may for instance detach same models and prepare them for distribution. After all instances of the batch processor have completed step 2, a post process is started. This is done outside the batch processor interface since it can not be guaranteed which instance of the batch processor finishes last and is therefore the one which could be running the post process.
 
+
+- Run multiple chained sessions of the batch processor in parallel with a pre and post process executed outside the batch processor environment [modify parallel with pre and post process](https://github.com/jchristel/SampleCodeRevitBatchProcessor/blob/Revit-2019/BAT/MofifyChainedParallelWithPreAndPostProcess.bat)
+
+Use cases: in scenarios where a pre process requires a separate user interface to allow for input (i.e. a file selection) followed by multiple steps needing to be applied to Revit files which cannot be done in one step. This is than followed by a post process script executed after all parallel running task processes are finished.
+
 ## UI Samples
 
-These scripts located in the /UI folder show, as a sample, a task file selection user interface which currently needs to be run before the batch processor process.
+These scripts located in the /UI folder show, as a sample, a task file selection user interface which currently needs to be run as a separate pre process outside of batch processor.
 
-Batch file sample to be provided soon. 
+Batch file sample is provided above. 
 
 ## Typical Task Script Structure
 
@@ -87,11 +92,11 @@ The sample scripts provided make use of some utility libraries. A list of curren
 
 | Name | Content |
 |---|---|
-| Common | TBC |
-| CommonPost | TBC | 
-| RevitExport | TBC |
-| RevitSharedParameterAdd | TBC |
-| SolibriIFCOptimizer | TBC |
-| RevitFamilyUtils | TBC |
-| RevitFamilyLoadOption | TBC |
-| Result | TBC |
+| Common | Utility functions covering: transactions, view selection and deletion, element worksets and deletion, Revit and CAD links reload and deletion, Revit file Syncing, saving and file names |
+| CommonPost | Utility functions covering: general file modifications (copy, delete, rename), date stamps, combine text files | 
+| RevitExport | Utilities to export to IFC: built in and 3rd party, Export to NWC |
+| RevitSharedParameterAdd | Utilities to add shared parameters to Revit project files |
+| SolibriIFCOptimizer | Utilities to run Solibri IFC optimizer |
+| RevitFamilyUtils | Utilities to load families,  filter family symbols |
+| RevitFamilyLoadOption | Class used by Revit Family Utils module |
+| Result | Class storing the outcome of a method as true or false, any user readable message to go with it and any object needing returning |
