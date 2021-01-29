@@ -37,6 +37,24 @@ Step 2 may for instance detach same models and prepare them for distribution. Af
 
 Use cases: in scenarios where a pre process requires a separate user interface to allow for input (i.e. a file selection) followed by multiple steps needing to be applied to Revit files which cannot be done in one step. This is than followed by a post process script executed after all parallel running task processes are finished.
 
+
+***
+
+Batch files and Revit Worksharing Monitor glitch
+
+I noticed the other day that, in some cases, the Revit Worksharing Monitor is locking one of the temp lock files the batch scripts create to check whether a process is still running or not. This seems to happen in situations where an instance of Worksharing Monitor is automatically started together with Revit through Batch Processor. While Revit Batch Processor kills the actual Revit session it started, it will not kill Revit Worksharing Monitor which, in turn, maintains the lock and the batch file will not proceed at this point.
+
+Workarounds:
+
+- Manually close any Worksharing Monitor session popping up at the beginning of a batch run (not great)
+- Close all Worksharing Monitor sessions once the batch script appears to have locked up. It will keep on going once the offending Worksharing Monitor session is closed. (not much better)
+- Disable Worksharing Monitor at Revit start up
+
+Will need to do some more research to check whether there are other options available.
+
+***
+
+
 ## UI Samples
 
 These scripts located in the /UI folder show, as a sample, a task file selection user interface which currently needs to be run as a separate pre process outside of batch processor.
