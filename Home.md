@@ -110,11 +110,15 @@ The sample scripts provided make use of some utility libraries. A list of curren
 
 | Name | Content |
 |---|---|
-| Common | Utility functions covering: transactions, view selection and deletion, element worksets and deletion, Revit and CAD links reload and deletion, Revit file Syncing, saving and file names |
-| CommonPost | Utility functions covering: general file modifications (copy, delete, rename), date stamps, combine text files | 
+| BatchProcessorLogUtils | Utility functions to process logs created by batch processor and check for any exceptions |
+| RevitBIM360 | Utility functions for BIM360 file path |
+| RevitCommonAPI | Utility functions covering: transactions, element worksets and deletion, Revit file Syncing, saving |
+| RevitDesignSetOptions | Utility functions retrieving design set and design options |
+| RevitDetailItems | Utility functions retrieving filled regions only in the moment |
 | RevitExport | Utilities to export to IFC: built in and 3rd party, Export to NWC |
+| RevitFamilyLoadOption | Class used by Revit Family Utils module |
+| RevitFamilyUtils | Utilities to load families,  filter family symbols, InPlace families |
 | RevitSharedParameterAdd | Utilities to add shared parameters to Revit project files |
 | SolibriIFCOptimizer | Utilities to run Solibri IFC optimizer |
-| RevitFamilyUtils | Utilities to load families,  filter family symbols |
-| RevitFamilyLoadOption | Class used by Revit Family Utils module |
 | Result | Class storing the outcome of a method as true or false, any user readable message to go with it and any object needing returning |
+| Utility | Utility functions covering: general file modifications (copy, delete, rename), date stamps, combine text files |
