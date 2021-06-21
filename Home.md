@@ -116,14 +116,10 @@ The sample scripts provided make use of some utility libraries. A list of curren
 | Name | Content |
 |---|---|
 | BatchProcessorLogUtils | Utility functions to process logs created by batch processor and check for any exceptions |
-| RevitBIM360 | Utility functions for BIM360 file path |
 | RevitCommonAPI | Utility functions covering: transactions, element worksets and deletion, Revit file Syncing, saving |
-| RevitDesignSetOptions | Utility functions retrieving design set and design options |
-| RevitDetailItems | Utility functions retrieving filled regions only in the moment |
-| RevitExport | Utilities to export to IFC: built in and 3rd party, Export to NWC |
-| RevitFamilyLoadOption | Class used by Revit Family Utils module |
-| RevitFamilyUtils | Utilities to load families,  filter family symbols, InPlace families |
-| RevitSharedParameterAdd | Utilities to add shared parameters to Revit project files |
+| Revit...Someting | Utility functions relating to the element category in the module name |
 | SolibriIFCOptimizer | Utilities to run Solibri IFC optimizer |
+| SystemProcess | Utilities around system processes |
 | Result | Class storing the outcome of a method as true or false, any user readable message to go with it and any object needing returning |
 | Utility | Utility functions covering: general file modifications (copy, delete, rename), date stamps, combine text files |
+| WorksharingMonitorProcess | Utility functions to kill work sharing monitor application |
