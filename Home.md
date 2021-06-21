@@ -49,8 +49,7 @@ Workarounds:
 - Manually close any Worksharing Monitor session popping up at the beginning of a batch run (not great)
 - Close all Worksharing Monitor sessions once the batch script appears to have locked up. It will keep on going once the offending Worksharing Monitor session is closed. (not much better)
 - Disable Worksharing Monitor at Revit start up
-
-Will need to do some more research to check whether there are other options available.
+- Use WorksharingMonitorProcess library to kill any running Worksharing monitor sessions
 
 ***
 
