@@ -78,12 +78,17 @@ debug_ = False
 - Path and import of libraries these sample scripts rely on. In the moment I have multiple copies of these scripts and their libraries scattered around multiple project location. Not ideal, but it allows for customisation and tinkering without introducing breaking changes to all project versions.
 
 ```python
-# set path to common library
+# path to library modules
+commonLibraryLocation_ = r'C:\temp'
+# path to directory containing this script (in case there are any other modules to be loaded from here)
+scriptLocation_ = r'C:\temp'
+
+# set path to library and this script
 import sys
-sys.path.append(commonlibraryDebugLocation_)
-# import common library
-import Common as com
-from Common import *
+sys.path += [commonLibraryLocation_, scriptLocation_]
+
+#import common libraries
+import RevitCommonAPI as com
 ```
 
 - Another import block (could probably be moved to the top one)
