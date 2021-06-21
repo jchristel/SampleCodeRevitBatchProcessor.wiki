@@ -3,14 +3,11 @@ These methods are used repeatedly in the code samples provided. In order for the
 
 `import Common as com`
 
-`from Common import *`
 
 or if located elsewhere referenced as follows:
 
 `import sys`
-
-`sys.path.append(commonlibraryLocation)`
+`sys.path += [commonLibraryLocation_, otherlocation_]`
 
 `import Common as com`
 
-`from Common import *`
