@@ -7,6 +7,7 @@ These methods are used repeatedly in the code samples provided. In order for the
 or if located elsewhere referenced as follows:
 
 `import sys`
+
 `sys.path += [commonLibraryLocation_, otherlocation_]`
 
 `import Common as com`
