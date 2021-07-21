@@ -122,3 +122,4 @@ The sample scripts provided make use of some utility libraries. A list of curren
 | Result | Class storing the outcome of a method as true or false, any user readable message to go with it and any object needing returning |
 | Utility | Utility functions covering: general file modifications (copy, delete, rename), date stamps, combine text files |
 | WorksharingMonitorProcess | Utility functions to kill work sharing monitor application |
+| timer | a timer class |
