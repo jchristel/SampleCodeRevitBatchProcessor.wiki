@@ -125,4 +125,4 @@ The sample scripts provided make use of some utility libraries. A list of curren
 | timer | a timer class |
 
 For a more detailed documentation refer to:
-[](https://jchristel.github.io/SampleCodeRevitBatchProcessor/)
+[docs](https://jchristel.github.io/SampleCodeRevitBatchProcessor/)
