@@ -124,5 +124,5 @@ The sample scripts provided make use of some utility libraries. A list of curren
 | WorksharingMonitorProcess | Utility functions to kill work sharing monitor application |
 | timer | a timer class |
 
-For a more detailed documentation refer to:
+For a more detailed documentation refer to the
 [docs](https://jchristel.github.io/SampleCodeRevitBatchProcessor/)
