@@ -7,11 +7,12 @@ This repository is contains 2 main sections
 
 ## duHast
 
-DuHast is setup in 4 name spaces:
+DuHast is setup in 45 name spaces:
 
 * Revit: which contains Revit API samples and is broken up by Revit categories
-* Data: attempts to export Revit elements an analyse them 
+* Data: attempts to export Revit elements to analyse them 
    * Rooms vs ceilings: using shapely package to find which ceilings are modelled in a room
+* Geometry: some basic geometry classes which are used in /Data to store geometry information of elements and make them accessible outside the Revit API
 * UI: A basic user interface to allow file selection in Revit Batch Processor
 * Utility: A collection of, mainly file related, utility functions
 
