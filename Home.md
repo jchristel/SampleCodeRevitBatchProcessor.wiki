@@ -34,6 +34,17 @@ Some basic geometry classes which are used in /Data to store geometry informatio
 
 A small collections of UI focussed pyRevit functions used in the pyRevit sample extension.
 
+In order for this extension to work, a copy of duHast needs to be placed into the extension directory:
+ 
+YourExtensionsDirectory/
+├── duHast-202x.extension
+│   ├── bin/        # .dll of c# library
+│   ├── lib/
+│   │   ├── duHast  # a copy of duHast
+│   ├── duHast.tab/ # the content of the duHast tab
+
+I'm not confident that installing duHast as a pypi package will work in the context of the Revit API. Could be wrong though...
+
 ### Revit
 
 This contains a large number of utility functions relating to Revit. The structure follows loosely the Revit categories naming structure.
